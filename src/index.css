@@ -1,0 +1,166 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Lexend:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap");
+
+@font-face {
+  font-family: "satoshi-regular";
+  src: url("/src/assets/fonts/Satoshi-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "satoshi-medium";
+  src: url("/src/assets/fonts/Satoshi-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "satoshi-bold";
+  src: url("/src/assets/fonts/Satoshi-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "satoshi-black";
+  src: url("/src/assets/fonts/Satoshi-Black.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+}
+
+:root {
+  --radius: 1.5rem;
+  --background: linear-gradient(135deg, #0f0f1e 0%, #1a1a2e 50%, #16213e 100%);
+  --background-solid: #0f0f1e;
+  --foreground: #f5f7fa;
+  --card: rgba(25, 35, 60, 0.4);
+  --card-foreground: #f5f7fa;
+  --popover: rgba(15, 15, 30, 0.5);
+  --popover-foreground: #f5f7fa;
+  --primary: #6366f1;
+  --primary-foreground: #f5f7fa;
+  --secondary: #ec4899;
+  --secondary-foreground: #f5f7fa;
+  --muted: #64748b;
+  --muted-foreground: #cbd5e1;
+  --accent: #f59e0b;
+  --accent-foreground: #f5f7fa;
+  --destructive: #ef4444;
+  --border: rgba(100, 116, 139, 0.2);
+  --input: rgba(30, 30, 50, 0.6);
+  --ring: #6366f1;
+  --chart-1: #6366f1;
+  --chart-2: #ec4899;
+  --chart-3: #f59e0b;
+  --chart-4: #10b981;
+  --chart-5: #3b82f6;
+  --sidebar: rgba(25, 35, 60, 0.3);
+  --sidebar-foreground: #f5f7fa;
+  --sidebar-primary: #6366f1;
+  --sidebar-primary-foreground: #f5f7fa;
+  --sidebar-accent: #ec4899;
+  --sidebar-accent-foreground: #f5f7fa;
+  --sidebar-border: rgba(100, 116, 139, 0.2);
+  --sidebar-ring: #6366f1;
+}
+
+.dark {
+  --background: linear-gradient(135deg, #0f0f1e 0%, #1a1a2e 50%, #16213e 100%);
+  --background-solid: #0f0f1e;
+  --foreground: #f5f7fa;
+  --card: rgba(25, 35, 60, 0.4);
+  --card-foreground: #f5f7fa;
+  --popover: rgba(15, 15, 30, 0.5);
+  --popover-foreground: #f5f7fa;
+  --primary: #6366f1;
+  --primary-foreground: #f5f7fa;
+  --secondary: #ec4899;
+  --secondary-foreground: #f5f7fa;
+  --muted: #64748b;
+  --muted-foreground: #cbd5e1;
+  --accent: #f59e0b;
+  --accent-foreground: #f5f7fa;
+  --destructive: #ef4444;
+  --border: rgba(100, 116, 139, 0.2);
+  --input: rgba(30, 30, 50, 0.6);
+  --ring: #6366f1;
+}
+
+* {
+  border-color: rgba(100, 116, 139, 0.2);
+}
+
+body {
+  background: linear-gradient(135deg, #0f0f1e 0%, #1a1a2e 50%, #16213e 100%);
+  color: #f5f7fa;
+  font-family: "Space Grotesk", "Lexend", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Glassmorphism effect */
+.glass {
+  background: rgba(25, 35, 60, 0.4);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(100, 116, 139, 0.15);
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #6366f1, #ec4899, #f59e0b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Smooth animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+.float {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.gradient-shift {
+  background-size: 200% 200%;
+  animation: gradient-shift 6s ease infinite;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0e27;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e3a5f;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00d9ff;
+}
